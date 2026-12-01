@@ -229,7 +229,7 @@
     "eslint-plugin-import-helpers": "^2.0.2",
     "eslint-plugin-prettier": "^5.5.6",
     "fs-extra": "^11.4.1",
-    "glob": "^13.0.6",
+    "glob": "^14.0.6",
     "husky": "^9.1.7",
     "lint-staged": "^17.6.0",
     "mocha": "^11.8.0",
